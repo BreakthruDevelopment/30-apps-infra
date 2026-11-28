@@ -114,3 +114,10 @@ apps:
     ai: gemini
     timeout: 300s
     secrets: [COST_SCALER_REFRESH_TOKEN, COST_SCALER_GCP_PRICING_API_KEY]
+  - name: discovery-workbench
+    title: Discovery Workbench
+    clouds: [aws]
+    image: ghcr.io/breakthrudevelopment/20-discovery-workbench
+    tag: sha-d5358ad
+    domain: app20.breakthruventures.ai
+    ai: demo
