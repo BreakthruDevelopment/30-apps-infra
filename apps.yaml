@@ -118,6 +118,6 @@ apps:
     title: Discovery Workbench
     clouds: [aws]
     image: ghcr.io/breakthrudevelopment/20-discovery-workbench
-    tag: sha-632125d
+    tag: sha-84001d2
     domain: app20.breakthruventures.ai
     ai: demo
