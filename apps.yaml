@@ -121,3 +121,10 @@ apps:
     tag: sha-84001d2
     domain: app20.breakthruventures.ai
     ai: demo
+  - name: enablement-kit
+    title: Engineering Enablement Kit
+    clouds: [aws]
+    image: ghcr.io/breakthrudevelopment/19-enablement-kit
+    tag: sha-f8efbb2
+    domain: app19.breakthruventures.ai
+    ai: demo
