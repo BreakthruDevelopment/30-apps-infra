@@ -128,3 +128,10 @@ apps:
     tag: sha-f8efbb2
     domain: app19.breakthruventures.ai
     ai: demo
+  - name: procure-to-pay
+    title: Procure-to-Pay
+    clouds: [aws]
+    image: ghcr.io/breakthrudevelopment/18-procure-to-pay
+    tag: sha-cadbe4d
+    domain: app18.breakthruventures.ai
+    ai: demo
