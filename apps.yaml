@@ -125,7 +125,7 @@ apps:
     title: Engineering Enablement Kit
     clouds: [aws]
     image: ghcr.io/breakthrudevelopment/19-enablement-kit
-    tag: sha-f8efbb2
+    tag: sha-7c9bc5b
     domain: app19.breakthruventures.ai
     ai: demo
   - name: procure-to-pay
